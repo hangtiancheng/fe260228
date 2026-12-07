@@ -16,7 +16,7 @@ export function AppHeader({ activePath }: AppHeaderProps) {
   const { user } = useAuthSession(session);
 
   return (
-    <header className="bg-background/70 sticky top-0 z-20 [mask-image:linear-gradient(to_bottom,black_calc(100%-1px),transparent)] backdrop-blur-xl backdrop-saturate-150">
+    <header className="bg-background/70 sticky top-0 z-20 mask-[linear-gradient(to_bottom,black_calc(100%-1px),transparent)] backdrop-blur-xl backdrop-saturate-150">
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2">
         <div className="flex items-center gap-3">
           <Button

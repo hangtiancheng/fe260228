@@ -12,7 +12,7 @@ export function ChatMessageList({ messages }: ChatMessageListProps) {
   if (messages.length === 0) return <EmptyState />;
 
   return (
-    <div className="bg-card flex min-h-[34rem] flex-col gap-5 overflow-y-auto rounded-xl border p-5">
+    <div className="bg-card flex min-h-136 flex-col gap-5 overflow-y-auto rounded-xl border p-5">
       <AnimatePresence>
         {messages.map((message, index) => {
           const key = `${message.role}-${index}`;
