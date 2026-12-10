@@ -38,7 +38,7 @@ function CourseLearningContent({
           Learning mode
         </Badge>
         <h1 className="text-4xl font-bold">{title}</h1>
-        <p className="text-muted-foreground mt-3">
+        <p className="mt-3 text-muted-foreground">
           Spell each word after reading the definition and translation.
         </p>
       </header>
@@ -47,7 +47,7 @@ function CourseLearningContent({
       {!session.isLoading && session.words.length === 0 ? <EmptyState /> : null}
       {session.currentWord ? (
         <>
-          <div className="text-muted-foreground flex justify-between text-sm">
+          <div className="flex justify-between text-sm text-muted-foreground">
             <span>
               Word {currentPosition} / {session.words.length}
             </span>
@@ -59,7 +59,7 @@ function CourseLearningContent({
           />
           <SpellingGrid cells={session.cells} updateCell={session.updateCell} />
           {!session.isComplete ? (
-            <p className="text-muted-foreground text-center text-sm">
+            <p className="text-center text-sm text-muted-foreground">
               Spell the word correctly to continue.
             </p>
           ) : null}

@@ -21,7 +21,7 @@ export function WordCard({ word }: WordCardProps) {
       <Card className="h-full shadow-sm transition-shadow hover:shadow-md">
         <CardContent className="flex flex-col gap-4">
           <div>
-            <h2 className="text-primary text-xl font-semibold">{word.word}</h2>
+            <h2 className="text-xl font-semibold text-primary">{word.word}</h2>
             <Button
               className="mt-1"
               onClick={() => speakText(word.word)}
@@ -33,10 +33,10 @@ export function WordCard({ word }: WordCardProps) {
               {word.phonetic ?? "Play pronunciation"}
             </Button>
           </div>
-          <p className="text-muted-foreground line-clamp-3 text-sm">
+          <p className="line-clamp-3 text-sm text-muted-foreground">
             {word.definition ?? "No definition available."}
           </p>
-          <div className="text-muted-foreground line-clamp-3 text-sm">
+          <div className="line-clamp-3 text-sm text-muted-foreground">
             <MarkdownMessage content={word.translation ?? ""} />
           </div>
           <WordBadges word={word} />

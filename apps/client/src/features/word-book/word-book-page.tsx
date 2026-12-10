@@ -28,14 +28,14 @@ export function WordBook() {
     <div className="flex flex-col gap-8">
       <header className="text-center">
         <Badge
-          className="bg-primary/10 text-primary mb-3 gap-2 [&>svg]:size-4"
+          className="mb-3 gap-2 bg-primary/10 text-primary [&>svg]:size-4"
           variant="secondary"
         >
           <BookOpen aria-hidden="true" />
           Vocabulary Library
         </Badge>
         <h1 className="text-4xl font-bold">Explore the word book</h1>
-        <p className="text-muted-foreground mx-auto mt-3 max-w-2xl">
+        <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
           Search curated dictionary entries across exam tracks, frequency lists,
           and safe translated notes.
         </p>

@@ -39,7 +39,7 @@ export function WordDetailCard({
           animate={{ filter: isHidden ? "blur(8px)" : "blur(0px)" }}
           className={cn("text-center", isHidden && "select-none")}
         >
-          <h2 className="text-primary text-4xl font-bold">{word.word}</h2>
+          <h2 className="text-4xl font-bold text-primary">{word.word}</h2>
           <Button
             variant="ghost"
             size="sm"
@@ -51,16 +51,16 @@ export function WordDetailCard({
             {word.phonetic ?? "Play pronunciation"}
           </Button>
         </motion.div>
-        <section className="bg-muted rounded-lg p-4">
-          <h3 className="text-muted-foreground mb-2 text-xs font-bold uppercase">
+        <section className="rounded-lg bg-muted p-4">
+          <h3 className="mb-2 text-xs font-bold text-muted-foreground uppercase">
             Definition
           </h3>
           <MarkdownMessage
             content={word.definition ?? "No definition available."}
           />
         </section>
-        <section className="bg-muted rounded-lg p-4">
-          <h3 className="text-muted-foreground mb-2 text-xs font-bold uppercase">
+        <section className="rounded-lg bg-muted p-4">
+          <h3 className="mb-2 text-xs font-bold text-muted-foreground uppercase">
             Translation
           </h3>
           <MarkdownMessage

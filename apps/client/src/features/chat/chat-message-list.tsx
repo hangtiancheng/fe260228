@@ -12,7 +12,7 @@ export function ChatMessageList({ messages }: ChatMessageListProps) {
   if (messages.length === 0) return <EmptyState />;
 
   return (
-    <div className="bg-card flex min-h-136 flex-col gap-5 overflow-y-auto rounded-xl border p-5">
+    <div className="flex min-h-136 flex-col gap-5 overflow-y-auto rounded-xl border bg-card p-5">
       <AnimatePresence>
         {messages.map((message, index) => {
           const key = `${message.role}-${index}`;
@@ -27,7 +27,7 @@ export function ChatMessageList({ messages }: ChatMessageListProps) {
                 layout
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
               >
-                <div className="bg-primary text-primary-foreground ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm px-4 py-3">
+                <div className="ml-auto w-fit max-w-[85%] rounded-2xl rounded-br-sm bg-primary px-4 py-3 text-primary-foreground">
                   {message.content}
                 </div>
               </motion.div>
@@ -44,15 +44,15 @@ export function ChatMessageList({ messages }: ChatMessageListProps) {
               layout
               transition={{ type: "spring", stiffness: 300, damping: 30 }}
             >
-              <span className="text-muted-foreground px-1 text-xs">
+              <span className="px-1 text-xs text-muted-foreground">
                 fe260228
               </span>
               {message.reasoning ? (
-                <div className="bg-secondary text-muted-foreground mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-sm px-4 py-2 text-xs">
+                <div className="mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-sm bg-secondary px-4 py-2 text-xs text-muted-foreground">
                   {message.reasoning}
                 </div>
               ) : null}
-              <div className="bg-muted text-muted-foreground mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-sm px-4 py-3 shadow-sm">
+              <div className="mr-auto w-fit max-w-[85%] rounded-2xl rounded-bl-sm bg-muted px-4 py-3 text-muted-foreground shadow-sm">
                 {message.content ? (
                   <MarkdownMessage content={message.content} />
                 ) : (

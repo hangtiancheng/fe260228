@@ -22,17 +22,17 @@ export function AccountCard({ logout, user }: AccountCardProps) {
       <CardContent>
         <div className="flex flex-col gap-4">
           <div className="grid grid-cols-2 gap-4">
-            <div className="bg-muted rounded-lg p-4">
-              <div className="text-muted-foreground text-sm">
+            <div className="rounded-lg bg-muted p-4">
+              <div className="text-sm text-muted-foreground">
                 Words mastered
               </div>
-              <div className="font-display text-primary text-2xl font-bold">
+              <div className="font-display text-2xl font-bold text-primary">
                 {user.wordNumber}
               </div>
             </div>
-            <div className="bg-muted rounded-lg p-4">
-              <div className="text-muted-foreground text-sm">Practice days</div>
-              <div className="font-display text-foreground text-2xl font-bold">
+            <div className="rounded-lg bg-muted p-4">
+              <div className="text-sm text-muted-foreground">Practice days</div>
+              <div className="font-display text-2xl font-bold text-foreground">
                 {user.dayNumber}
               </div>
             </div>

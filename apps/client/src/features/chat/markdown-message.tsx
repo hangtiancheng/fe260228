@@ -10,7 +10,7 @@ export function MarkdownMessage({ content }: MarkdownMessageProps) {
 
   return (
     <div
-      className="prose prose-sm text-foreground max-w-none"
+      className="prose prose-sm max-w-none text-foreground"
       dangerouslySetInnerHTML={{ __html: html }}
     />
   );

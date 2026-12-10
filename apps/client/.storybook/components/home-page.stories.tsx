@@ -15,13 +15,13 @@ export const LandingSections: Story = {
   render: () => (
     <div className="flex max-w-5xl flex-col gap-8">
       <section className="text-center">
-        <Badge className="bg-primary/10 text-primary mb-4" variant="secondary">
+        <Badge className="mb-4 bg-primary/10 text-primary" variant="secondary">
           Why fe260228
         </Badge>
         <h1 className="font-display text-4xl font-bold tracking-tight">
           A sharper way to practice
         </h1>
-        <p className="text-muted-foreground mx-auto mt-4 max-w-2xl leading-8">
+        <p className="mx-auto mt-4 max-w-2xl leading-8 text-muted-foreground">
           Redesigned sections keep the legacy value proposition while GSAP home
           motion restores stat counters and scroll-triggered feature entry.
         </p>

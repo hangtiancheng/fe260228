@@ -14,11 +14,11 @@ export function ChatExperience() {
   return (
     <div className="flex flex-col gap-6">
       <header>
-        <Badge variant="secondary" className="bg-primary/10 text-primary mb-3">
+        <Badge variant="secondary" className="mb-3 bg-primary/10 text-primary">
           Realtime chat
         </Badge>
         <h1 className="text-4xl font-black">AI conversation studio</h1>
-        <p className="text-muted-foreground mt-3 max-w-2xl">
+        <p className="mt-3 max-w-2xl text-muted-foreground">
           Switch roles, stream safe AI responses, and practice with typed
           realtime boundaries.
         </p>

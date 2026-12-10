@@ -43,7 +43,7 @@ export function RegisterForm({ close, setMode }: AuthFormProps) {
         <h2 className="font-display text-3xl font-bold tracking-tight">
           Create your account
         </h2>
-        <p className="text-muted-foreground text-sm">
+        <p className="text-sm text-muted-foreground">
           Save vocabulary, streaks, and AI chat progress.
         </p>
       </div>
@@ -53,7 +53,7 @@ export function RegisterForm({ close, setMode }: AuthFormProps) {
           <div className="relative">
             <User
               aria-hidden="true"
-              className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
+              className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
             />
             <Input
               className="pl-9"
@@ -68,7 +68,7 @@ export function RegisterForm({ close, setMode }: AuthFormProps) {
           <div className="relative">
             <Phone
               aria-hidden="true"
-              className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
+              className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
             />
             <Input
               className="pl-9"
@@ -84,7 +84,7 @@ export function RegisterForm({ close, setMode }: AuthFormProps) {
           <div className="relative">
             <Mail
               aria-hidden="true"
-              className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
+              className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
             />
             <Input
               className="pl-9"
@@ -100,7 +100,7 @@ export function RegisterForm({ close, setMode }: AuthFormProps) {
           <div className="relative">
             <Lock
               aria-hidden="true"
-              className="text-muted-foreground pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2"
+              className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground"
             />
             <Input
               className="pl-9"

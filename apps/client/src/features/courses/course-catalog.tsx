@@ -11,11 +11,11 @@ export function CourseCatalog() {
   return (
     <div className="flex flex-col gap-8">
       <header className="text-center">
-        <Badge className="bg-primary/10 text-primary mb-3" variant="secondary">
+        <Badge className="mb-3 bg-primary/10 text-primary" variant="secondary">
           Vocabulary Courses
         </Badge>
         <h1 className="text-4xl font-black">Curated vocabulary tracks</h1>
-        <p className="text-muted-foreground mx-auto mt-3 max-w-2xl">
+        <p className="mx-auto mt-3 max-w-2xl text-muted-foreground">
           Pick a track and start practicing with focused word batches.
         </p>
       </header>

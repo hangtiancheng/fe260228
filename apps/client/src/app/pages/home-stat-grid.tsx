@@ -16,7 +16,7 @@ export function HomeStatGrid({ values }: HomeStatGridProps) {
 
         return (
           <div
-            className="bg-card flex items-center justify-between gap-4 rounded-lg border p-5 shadow-sm"
+            className="flex items-center justify-between gap-4 rounded-lg border bg-card p-5 shadow-sm"
             key={stat.label}
           >
             <div className="flex flex-col gap-1">
@@ -27,11 +27,11 @@ export function HomeStatGrid({ values }: HomeStatGridProps) {
               >
                 {value}
               </span>
-              <span className="text-muted-foreground text-sm">
+              <span className="text-sm text-muted-foreground">
                 {stat.label}
               </span>
             </div>
-            <Icon aria-hidden="true" className="text-primary size-7 shrink-0" />
+            <Icon aria-hidden="true" className="size-7 shrink-0 text-primary" />
           </div>
         );
       })}

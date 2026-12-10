@@ -20,10 +20,10 @@ export function SettingsProfile() {
   if (!state.user || !state.form) {
     return (
       <>
-        <section className="bg-muted flex min-h-96 flex-col items-center justify-center rounded-lg p-8 text-center">
+        <section className="flex min-h-96 flex-col items-center justify-center rounded-lg bg-muted p-8 text-center">
           <div className="max-w-md">
             <h1 className="text-4xl font-bold">Sign in to manage settings</h1>
-            <p className="text-muted-foreground py-4">
+            <p className="py-4 text-muted-foreground">
               Profile, avatar, and daily reminder controls require an account.
             </p>
             <Button onClick={() => setIsAuthOpen(true)} type="button">
@@ -47,7 +47,7 @@ export function SettingsProfile() {
             Account Settings
           </Badge>
           <h1 className="text-4xl font-bold">Tune your learning profile</h1>
-          <p className="text-muted-foreground mt-3 max-w-2xl">
+          <p className="mt-3 max-w-2xl text-muted-foreground">
             Keep your profile fresh and configure reminders for daily practice.
           </p>
         </div>

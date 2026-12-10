@@ -2,9 +2,9 @@ import { Inbox } from "lucide-react";
 
 export function EmptyState() {
   return (
-    <section className="bg-muted flex min-h-72 items-center justify-center rounded-lg">
+    <section className="flex min-h-72 items-center justify-center rounded-lg bg-muted">
       <div className="flex max-w-md flex-col items-center gap-3 text-center">
-        <Inbox aria-hidden="true" className="text-muted-foreground size-9" />
+        <Inbox aria-hidden="true" className="size-9 text-muted-foreground" />
         <h2 className="text-xl font-semibold tracking-tight">
           Nothing here yet
         </h2>

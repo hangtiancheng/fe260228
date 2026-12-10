@@ -40,7 +40,7 @@ export function AuthDialog({ close, isOpen }: AuthDialogProps) {
                 : "Build your first practice loop with living vocabulary."
             }
           />
-          <div className="bg-card relative flex min-h-96 flex-col justify-center p-8">
+          <div className="relative flex min-h-96 flex-col justify-center bg-card p-8">
             {mode === "login" ? (
               <LoginForm close={close} setMode={setMode} />
             ) : (

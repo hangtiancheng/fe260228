@@ -25,13 +25,13 @@ export function HomePage() {
         />
       </section>
       <section className="home-intro text-center">
-        <Badge className="bg-primary/10 text-primary mb-4" variant="secondary">
+        <Badge className="mb-4 bg-primary/10 text-primary" variant="secondary">
           Why fe260228
         </Badge>
         <h2 className="font-display text-4xl font-bold tracking-tight">
           A sharper way to practice
         </h2>
-        <p className="text-muted-foreground mx-auto mt-4 max-w-2xl leading-8">
+        <p className="mx-auto mt-4 max-w-2xl leading-8 text-muted-foreground">
           The React migration keeps the trusted learning flow while adding typed
           API contracts, safer auth, and a lightweight vocabulary stream.
         </p>

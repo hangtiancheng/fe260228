@@ -24,7 +24,7 @@ export function WordBookPagination({
       >
         Previous
       </Button>
-      <span className="bg-background dark:border-input dark:bg-input/30 inline-flex h-9 items-center rounded-none border border-x-0 px-4 text-sm">
+      <span className="inline-flex h-9 items-center rounded-none border border-x-0 bg-background px-4 text-sm dark:border-input dark:bg-input/30">
         Page {page} / {totalPages} · {total} words
       </span>
       <Button

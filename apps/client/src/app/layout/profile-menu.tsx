@@ -21,7 +21,7 @@ export function ProfileMenu() {
 
   return (
     <DropdownMenu>
-      <DropdownMenuTrigger className="focus-visible:ring-ring/50 hover:bg-accent flex items-center gap-2 rounded-full p-1 transition-colors outline-none focus-visible:ring-2">
+      <DropdownMenuTrigger className="flex items-center gap-2 rounded-full p-1 transition-colors outline-none hover:bg-accent focus-visible:ring-2 focus-visible:ring-ring/50">
         <UserAvatar avatarUrl={user?.avatar ?? undefined} name={name} />
         <span className="hidden max-w-28 truncate text-sm font-bold md:inline">
           {name}
@@ -33,18 +33,18 @@ export function ProfileMenu() {
             <UserAvatar avatarUrl={user?.avatar ?? undefined} name={name} />
             <div className="min-w-0">
               <h2 className="truncate font-bold">{name}</h2>
-              <p className="text-muted-foreground truncate text-sm">{bio}</p>
+              <p className="truncate text-sm text-muted-foreground">{bio}</p>
             </div>
           </div>
           <div className="grid grid-cols-2 gap-2">
-            <div className="bg-muted rounded-lg p-3">
-              <div className="text-muted-foreground text-xs">Words</div>
+            <div className="rounded-lg bg-muted p-3">
+              <div className="text-xs text-muted-foreground">Words</div>
               <div className="font-display text-xl font-bold tabular-nums">
                 {user?.wordNumber ?? 0}
               </div>
             </div>
-            <div className="bg-muted rounded-lg p-3">
-              <div className="text-muted-foreground text-xs">Streak</div>
+            <div className="rounded-lg bg-muted p-3">
+              <div className="text-xs text-muted-foreground">Streak</div>
               <div className="font-display text-xl font-bold tabular-nums">
                 {user?.dayNumber ?? 0}
               </div>

@@ -12,7 +12,7 @@ export function MetricPill({ icon: Icon, label, value }: MetricPillProps) {
     <Badge
       aria-label={label}
       variant="secondary"
-      className="bg-primary/10 text-primary gap-2 px-4 py-2"
+      className="gap-2 bg-primary/10 px-4 py-2 text-primary"
     >
       <Icon aria-hidden="true" />
       <span className="font-bold tabular-nums">{value}</span>

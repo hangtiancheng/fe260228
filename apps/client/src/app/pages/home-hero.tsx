@@ -12,17 +12,17 @@ export type HomeHeroProps = {
 export function HomeHero({ isSignedIn, openAuth }: HomeHeroProps) {
   return (
     <section className="grid items-stretch gap-6 lg:grid-cols-[0.92fr_1.08fr]">
-      <Card className="from-primary/10 to-accent/20 overflow-hidden border-0 bg-gradient-to-br shadow-lg backdrop-blur-md">
+      <Card className="overflow-hidden border-0 bg-gradient-to-br from-primary/10 to-accent/20 shadow-lg backdrop-blur-md">
         <CardHeader className="gap-7 p-8 lg:p-12">
-          <Badge className="bg-primary/15 text-primary w-fit gap-2 px-3 py-1">
+          <Badge className="w-fit gap-2 bg-primary/15 px-3 py-1 text-primary">
             <Sparkles aria-hidden="true" />
             Five-day speaking streak starter
           </Badge>
           <div className="flex flex-col gap-4">
-            <h1 className="home-hero-title font-display max-w-3xl text-5xl leading-none font-bold tracking-tight lg:text-7xl">
+            <h1 className="home-hero-title max-w-3xl font-display text-5xl leading-none font-bold tracking-tight lg:text-7xl">
               Learn English with an AI scene partner.
             </h1>
-            <p className="home-hero-subtitle text-muted-foreground max-w-xl text-lg leading-8">
+            <p className="home-hero-subtitle max-w-xl text-lg leading-8 text-muted-foreground">
               Move from passive study into guided conversations, course
               pathways, and vocabulary review that keeps the legacy routes
               intact.

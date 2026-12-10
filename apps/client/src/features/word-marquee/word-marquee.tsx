@@ -23,9 +23,9 @@ function getLaneWords(words: readonly WordMarqueeItem[], lane: number) {
 
 function WordChip({ item }: { readonly item: WordMarqueeItem }) {
   return (
-    <li className="group hover:border-primary/60 hover:bg-primary/20 flex min-w-max items-center gap-3 rounded-full border border-white/15 bg-white/10 px-5 py-3 shadow-lg shadow-black/20 backdrop-blur-md transition hover:-translate-y-1">
+    <li className="group flex min-w-max items-center gap-3 rounded-full border border-white/15 bg-white/10 px-5 py-3 shadow-lg shadow-black/20 backdrop-blur-md transition hover:-translate-y-1 hover:border-primary/60 hover:bg-primary/20">
       <span className="text-2xl font-bold tracking-tight">{item.word}</span>
-      <span className="text-primary font-mono text-xs">{item.phonetic}</span>
+      <span className="font-mono text-xs text-primary">{item.phonetic}</span>
       <Badge className="border-white/20 text-white/75" variant="outline">
         {item.level}
       </Badge>
@@ -50,11 +50,11 @@ export function WordMarquee({
       <div className="relative z-10 flex h-full min-h-96 flex-col justify-between gap-8 p-6">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <Badge className="bg-primary text-primary-foreground gap-2 px-3 py-1">
+            <Badge className="gap-2 bg-primary px-3 py-1 text-primary-foreground">
               <Sparkles aria-hidden="true" />
               {eyebrow}
             </Badge>
-            <h2 className="font-display mt-4 max-w-lg text-4xl leading-none font-bold tracking-tight">
+            <h2 className="mt-4 max-w-lg font-display text-4xl leading-none font-bold tracking-tight">
               {title}
             </h2>
           </div>

@@ -27,14 +27,14 @@ export function CourseCard({ course, serverBaseUrl }: CourseCardProps) {
       whileTap={{ scale: 0.98 }}
     >
       <Card className="overflow-hidden shadow-sm transition-shadow hover:shadow-md">
-        <div className="bg-muted relative -mt-6 aspect-4/3 overflow-hidden rounded-t-lg">
+        <div className="relative -mt-6 aspect-4/3 overflow-hidden rounded-t-lg bg-muted">
           <img
             alt={course.name}
             className="size-full object-cover"
             src={imageUrl}
           />
           <Badge
-            className="bg-primary/10 text-primary absolute top-4 left-4"
+            className="absolute top-4 left-4 bg-primary/10 text-primary"
             variant="secondary"
           >
             Vocabulary
@@ -46,15 +46,15 @@ export function CourseCard({ course, serverBaseUrl }: CourseCardProps) {
           </h3>
         </CardHeader>
         <CardContent>
-          <p className="text-muted-foreground line-clamp-2 text-sm">
+          <p className="line-clamp-2 text-sm text-muted-foreground">
             {course.description ?? "Focused vocabulary practice course."}
           </p>
           <div className="flex items-center justify-between border-t pt-4">
-            <span className="text-muted-foreground flex items-center gap-2 text-sm">
+            <span className="flex items-center gap-2 text-sm text-muted-foreground">
               <GraduationCap aria-hidden="true" size={16} />
               {course.teacher}
             </span>
-            <span className="text-primary text-xl font-black">
+            <span className="text-xl font-black text-primary">
               ¥{course.price}
             </span>
           </div>

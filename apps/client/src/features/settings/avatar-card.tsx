@@ -34,7 +34,7 @@ export function AvatarCard({ avatarUrl, name, uploadAvatar }: AvatarCardProps) {
               {avatarUrl ? (
                 <AvatarImage alt={`${name} avatar`} src={avatarUrl} />
               ) : null}
-              <AvatarFallback className="bg-primary text-primary-foreground text-3xl font-bold">
+              <AvatarFallback className="bg-primary text-3xl font-bold text-primary-foreground">
                 {fallback}
               </AvatarFallback>
             </Avatar>
@@ -49,7 +49,7 @@ export function AvatarCard({ avatarUrl, name, uploadAvatar }: AvatarCardProps) {
               />
             </Button>
           </div>
-          <p className="text-muted-foreground text-xs">
+          <p className="text-xs text-muted-foreground">
             Supports png, jpg, and webp images up to the server upload limit.
           </p>
         </div>

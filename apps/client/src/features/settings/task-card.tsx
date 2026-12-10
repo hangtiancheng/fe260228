@@ -23,10 +23,10 @@ export function TaskCard({ form, setForm }: TaskCardProps) {
       </CardHeader>
       <CardContent>
         <FieldGroup>
-          <div className="bg-muted flex items-center justify-between rounded-lg p-4">
+          <div className="flex items-center justify-between rounded-lg bg-muted p-4">
             <span>
               <span className="block font-bold">Enable timing task</span>
-              <span className="text-muted-foreground text-sm">
+              <span className="text-sm text-muted-foreground">
                 Email is required to receive daily check-in reminders.
               </span>
             </span>

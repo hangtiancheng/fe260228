@@ -14,10 +14,10 @@ export function LearningCompleteCard({
       animate={{ opacity: 1, scale: 1 }}
       transition={{ type: "spring", stiffness: 300, damping: 25 }}
     >
-      <section className="bg-muted flex min-h-96 items-center justify-center rounded-lg">
+      <section className="flex min-h-96 items-center justify-center rounded-lg bg-muted">
         <div className="max-w-md text-center">
           <h2 className="text-3xl font-bold">Batch complete</h2>
-          <p className="text-muted-foreground py-4">
+          <p className="py-4 text-muted-foreground">
             Save this set as mastered and load the next focused practice batch.
           </p>
           <Button onClick={() => void saveMasteredWords()} type="button">

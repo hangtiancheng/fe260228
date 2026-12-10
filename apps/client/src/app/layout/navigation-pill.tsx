@@ -24,7 +24,7 @@ export function NavigationPill({ activePath, item }: NavigationPillProps) {
       {isActive ? (
         <motion.span
           layoutId="nav-pill-bg"
-          className="bg-primary absolute inset-0 rounded-full"
+          className="absolute inset-0 rounded-full bg-primary"
           transition={{ type: "spring", stiffness: 400, damping: 32 }}
         />
       ) : null}

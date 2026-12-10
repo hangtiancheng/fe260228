@@ -43,7 +43,7 @@ export function HomeFeatureGrid() {
           >
             <Card className="h-full shadow-sm transition-shadow hover:shadow-md">
               <CardHeader className="gap-4">
-                <div className="bg-primary/10 text-primary flex size-14 items-center justify-center rounded-lg">
+                <div className="flex size-14 items-center justify-center rounded-lg bg-primary/10 text-primary">
                   <Icon aria-hidden="true" size={28} />
                 </div>
                 <CardTitle className="font-display tracking-tight">
@@ -51,7 +51,7 @@ export function HomeFeatureGrid() {
                 </CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground leading-7">
+                <p className="leading-7 text-muted-foreground">
                   {feature.content}
                 </p>
               </CardContent>

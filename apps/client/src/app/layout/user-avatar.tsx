@@ -15,7 +15,7 @@ export function UserAvatar({ avatarUrl, name }: UserAvatarProps) {
   return (
     <Avatar className="size-10">
       {avatarUrl ? <AvatarImage alt={name} src={avatarUrl} /> : null}
-      <AvatarFallback className="bg-primary/10 text-primary text-sm font-bold">
+      <AvatarFallback className="bg-primary/10 text-sm font-bold text-primary">
         {fallback}
       </AvatarFallback>
     </Avatar>
