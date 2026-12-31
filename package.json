@@ -1,0 +1,80 @@
+{
+  "name": "fe260228",
+  "version": "0.1.0",
+  "private": true,
+  "description": "English vocabulary training and AI conversation workspace",
+  "license": "MIT",
+  "author": "hangtiancheng",
+  "homepage": "https://github.com/hangtiancheng/fe260228#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hangtiancheng/fe260228.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hangtiancheng/fe260228/issues"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24",
+    "pnpm": ">=12"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "scripts": {
+    "dev": "concurrently -k -n web,api \"pnpm client:dev\" \"pnpm server:dev\"",
+    "client:dev": "pnpm --filter client dev",
+    "server:dev": "pnpm --filter server dev",
+    "build": "pnpm -r run build",
+    "test": "pnpm -r run test",
+    "lint": "pnpm -r run lint",
+    "typecheck": "pnpm -r run typecheck",
+    "format": "pnpm -r run format",
+    "format:check": "pnpm -r run format:check",
+    "check": "pnpm -r run check",
+    "ci": "pnpm verify && pnpm build && pnpm storybook:build",
+    "start": "pnpm --filter server run start",
+    "db:migrate": "pnpm --filter server run db:migrate",
+    "db:deploy": "pnpm --filter server run db:deploy",
+    "db:seed": "pnpm --filter server run db:seed",
+    "prisma:generate": "pnpm --filter server run prisma:generate",
+    "prisma:validate": "pnpm --filter server run prisma:validate",
+    "word-book:import": "pnpm --filter server run word-book:import",
+    "staging:smoke": "pnpm --filter server run staging:smoke",
+    "storybook": "pnpm --filter client run storybook",
+    "storybook:build": "pnpm --filter client run storybook:build",
+    "fmt": "pnpm format",
+    "fmt:check": "pnpm format:check",
+    "tc": "pnpm typecheck",
+    "verify": "pnpm check && pnpm test",
+    "fix": "pnpm lint:fix && pnpm format",
+    "dev:client": "pnpm client:dev",
+    "dev:server": "pnpm server:dev",
+    "preview": "pnpm --filter client run preview",
+    "lint:fix": "pnpm -r run lint:fix",
+    "test:watch": "pnpm -r --parallel run test:watch",
+    "sb": "pnpm storybook",
+    "smoke": "pnpm staging:smoke",
+    "db:status": "pnpm --filter server run db:status",
+    "db:format": "pnpm --filter server run db:format",
+    "test:coverage": "pnpm --filter server run test:coverage",
+    "word-book:import:prod": "pnpm --filter server run word-book:import:prod",
+    "client:test": "pnpm --filter client run test",
+    "client:build": "pnpm --filter client run build",
+    "client:check": "pnpm --filter client run check",
+    "client:ci": "pnpm --filter client run ci",
+    "server:test": "pnpm --filter server run test",
+    "server:build": "pnpm --filter server run build",
+    "server:check": "pnpm --filter server run check",
+    "server:ci": "pnpm --filter server run ci",
+    "test:postgres": "pnpm --filter server run test:postgres",
+    "db:diff": "pnpm --filter server run db:diff"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  },
+  "keywords": [
+    "english-learning",
+    "vocabulary",
+    "typescript",
+    "pnpm"
+  ]
+}

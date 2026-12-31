@@ -1,0 +1,5 @@
+dist
+storybook-static
+public/mockServiceWorker.js
+coverage
+logs

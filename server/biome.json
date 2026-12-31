@@ -1,0 +1,13 @@
+{
+	"files": {
+		"includes": [
+			"**",
+			"!!src/generated",
+			"!!dist",
+			"!!coverage",
+			"!!node_modules"
+		]
+	},
+	"formatter": { "indentStyle": "tab" },
+	"linter": { "rules": { "preset": "recommended" } }
+}
